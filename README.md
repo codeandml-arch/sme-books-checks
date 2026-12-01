@@ -26,3 +26,5 @@ Then ask, for example: "Reconcile this GSTR-2B JSON with this purchase register.
 ## License
 
 MIT.
+
+[Privacy](https://github.com/codeandml-arch/sme-books-checks/blob/main/PRIVACY.md)
