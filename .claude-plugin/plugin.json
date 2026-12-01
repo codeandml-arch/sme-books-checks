@@ -1,7 +1,7 @@
 {
   "name": "sme-books-checks",
   "displayName": "SME Books Checks",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Two checks for Indian accountants: reconcile GSTR-2B against a purchase register, and audit a finance workbook for formula errors and tie-out gaps.",
   "author": { "name": "codeandml-arch" },
   "license": "MIT"

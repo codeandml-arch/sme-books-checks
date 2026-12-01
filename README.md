@@ -9,9 +9,7 @@ Two skills for Indian accountants and SME finance teams. Both run inside your Cl
 
 ## Install
 
-```
-/plugin install sme-books-checks --marketplace codeandml-arch/sme-books-checks
-```
+Install from the Claude directory (claude.ai/directory) once listed. To try it before then in Claude Code: clone this repo and run `claude --plugin-dir ./sme-books-checks`.
 
 Then ask, for example: "Reconcile this GSTR-2B JSON with this purchase register."
 

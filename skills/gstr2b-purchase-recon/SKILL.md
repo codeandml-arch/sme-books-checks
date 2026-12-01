@@ -32,7 +32,7 @@ Never auto-accept pass 2 or 3 as ITC.
 
 Totals at the top must tie: books total = matched + value-mismatch + probable + possible + books-only; 2B total = matched + value-mismatch + probable + possible + 2B-only. Probable and possible stay outside matched ITC.
 
-Save the workbook after a recalculation (LibreOffice headless) so totals show when opened. Add a rate check: flag any line whose tax is not a standard GST rate on its taxable value, and any inter-state supplier (first two digits of GSTIN differ from the recipient's) charged CGST/SGST.
+Save the workbook after a recalculation (LibreOffice headless) so totals show when opened. Add a rate check: flag any line whose tax is not a standard GST rate on its taxable value, and flag for review any inter-state supplier (first two digits of GSTIN differ from the recipient's) charged CGST/SGST; place of supply can make it correct, e.g. hotel stay, restaurant, or an event in the supplier's state.
 
 ## Limits
 Timelines and conditions for claiming ITC, blocked credits, reverse charge and the reporting period of each invoice are legal judgements. This skill lists mismatches; it does not decide eligibility. Check current rules before any statement about what is claimable.
